@@ -1,4 +1,4 @@
-/* New Things Every Day — Day 108 */
+/* New Things Every Day — Da 108 */
 /* Sorts a list of scores and prints a leaderboard */
 
 function dailyLog108() {
